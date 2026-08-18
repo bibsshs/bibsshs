@@ -1,16 +1,34 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**bibsshs/bibsshs** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<h1>hi there</h1>
 
-Here are some ideas to get you started:
+<p>i'm bianca <small>(bibs only for close ones)</small></p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<p>
+  i'm mostly interested in:
+</p>
+
+<div align="left">
+
+<ul>
+  <li>quantum information (quantum computing and qkd)</li>
+  <li>scientific computing (numerical simulations and high-performance programming)</li>
+  <li>neural networks and machine learning for optics</li>
+</ul>
+
+</div>
+
+<br>
+
+<p>feel free to reach me</p>
+<p>
+  <a href="mailto:bibsshs@protonmail.com">
+    ✉: bibsshs@protonmail.com
+  </a>
+</p>
+
+<hr width="50%">
+
+<small><em>ai doesn't think, we do.</em></small>
+
+</div>
