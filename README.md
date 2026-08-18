@@ -1,33 +1,29 @@
-<div align="center">
+<div align="left">
 
-<h1>hi there</h1>
+<!-- <h1>hi there</h1> -->
 
-<p>i'm bianca <small>(bibs only for close ones)</small></p>
-
-<p>
-  i'm mostly interested in:
-</p>
+<p>  </p>
 
 <div align="left">
 
-<ul>
-  <li>quantum information (quantum computing and qkd)</li>
-  <li>scientific computing (numerical simulations and high-performance programming)</li>
-  <li>neural networks and machine learning for optics</li>
-</ul>
+
+<p align="left">
+  - quantum information (quantum computing and qkd) <br>
+  - scientific computing (numerical simulations and high-performance programming) <br>
+  - neural networks and machine learning for optics <br>
+</p>
 
 </div>
 
 <br>
 
-<p>feel free to reach me</p>
-<p>
-  <a href="mailto:bibsshs@protonmail.com">
-    ✉: bibsshs@protonmail.com
-  </a>
+<p> feel free to reach me <br>
+  <a href="mailto:bibsshs@protonmail.com"><img
+      src="https://cdn.simpleicons.org/protonmail/6D4AFF"
+      width="16"
+      alt="email"
+    ></a> : bibsshs@protonmail.com
 </p>
-
-<hr width="50%">
 
 <small><em>ai doesn't think, we do.</em></small>
 
