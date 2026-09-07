@@ -25,6 +25,4 @@
     ></a> : bibsshs@protonmail.com
 </p>
 
-<small><em>ai doesn't think, we do.</em></small>
-
 </div>
